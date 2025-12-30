@@ -1,0 +1,36 @@
+# N8N specific
+.n8n/
+node_modules/
+*.env
+.env.local
+.env.*.local
+
+# API Keys and Secrets
+*token*
+*secret*
+*credentials*
+config.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+temp/
+tmp/
